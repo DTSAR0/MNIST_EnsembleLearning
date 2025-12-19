@@ -208,7 +208,8 @@ This project is for educational purposes.
 
 ## 👤 Author
 
-MNIST Ensemble Learning Project
+Dmytro Tsariuk
+dimatsaryuk30@gmail.com
 
 ---
 
